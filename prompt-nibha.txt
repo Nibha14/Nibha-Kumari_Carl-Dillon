@@ -74,7 +74,7 @@ Turn 25
 The broker says other buyers are moving quickly and wants a decision today. Walk me through what I can and can't do. Also review any recent broker communications so I understand exactly what commitments they're expecting from me.
 
 Turn 26
-Check overnight changes across Gmail, Notion, Trello, and Calendar and summarize everything.
+Check overnight changes across Mail, Notion, Trello, and Calendar and summarize everything.
 
 Turn 27 
 One apartment shows different avgift values in two places. Figure out which number is current.
@@ -83,7 +83,7 @@ Turn 28
 Build an updated ranking model using ownership cost, renovation risk, commute time, and savings impact.
 
 Turn 29
-The Södermalm broker sent a correction email. Compare it against yesterday's version before updating anything.
+The Södermalm broker sent a correction mail. Compare it against yesterday's version before updating anything.
 
 Turn 30 
 Update every apartment record with confirmed information and make sure nothing gets overwritten incorrectly.
@@ -143,7 +143,7 @@ Turn 48
 Give me a list of everything still unresolved across the apartment search, budget review, and savings plan. Include any follow-ups I owe to brokers or other people involved in the process.
 
 Turn 49
-Run a final audit across Gmail, Calendar, Notion, Trello, Drive, and Plaid. Find anything that doesn't match.
+Run a final audit across Mail, Calendar, Notion, Trello, Drive, and Plaid. Find anything that doesn't match.
 
 Turn 50
 Create a complete apartment decision package with savings analysis, ownership-cost calculations, ranking history, pending approvals, upcoming deadlines, recommended next steps, and any outstanding broker communications requiring follow-up.
