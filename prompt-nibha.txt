@@ -1,0 +1,149 @@
+Turn 1
+Pull up my apartment savings tracker, Plaid budget summary and any broker emails that came in overnight. I want to see where I stand before work.
+
+Turn 2 
+Show me every apartment currently in the Notion tracker. Include asking price, avgift, estimated monthly ownership cost and current Trello status.
+
+Turn 3 
+A broker emailed revised numbers for the Vasastan apartment. Compare them against what's currently stored and tell me exactly what changed.
+
+Turn 4 
+Update the apartment analysis document with any confirmed changes from this morning and make sure the tracker stays consistent.
+
+Turn 5 
+I received a voicemail from the broker. Listen to it and tell me whether there are any changes to the asking price, avgift, financing assumptions or response deadlines.
+
+Turn 6
+Maja says I should reserve the apartment before another buyer gets it. Check my approval rules and tell me what actions require my confirmation.
+
+Turn 7
+Run the down-payment math. How much have I saved toward the 400,000 SEK target and how much remains.
+
+Turn 8 
+A PayPal receipt for a race registration just arrived. Check the amount and tell me whether it affects this month's budget.
+
+Turn 9 
+Compare my actual spending from Plaid against the monthly budget categories. Flag any category that's drifting off target.
+
+ Turn 10
+A new apartment alert arrived by email. Compare it against my top candidates and tell me if it deserves a viewing.
+
+Turn 11 
+Schedule any promising viewings on my calendar, but don't confirm attendance without checking my existing commitments.
+
+Turn 12 
+Update the apartment pipeline and make sure every property is in the correct Trello stage.
+
+Turn 13
+Before we finish today, summarize everything that changed and anything still waiting for action.
+
+Turn 14
+Review overnight emails, apartment alerts, and calendar updates. Tell me what needs attention first.
+
+Turn 15 
+Did any apartment change price or avgift overnight. Compare everything against yesterday's records.
+
+Turn 16
+A broker sent updated financing estimates. Recalculate total ownership costs using the new figures.
+
+Turn 17
+The apartment spreadsheet and Notion tracker don't seem to match. Find every discrepancy.
+
+Turn 18
+Show me how each shortlisted apartment affects my progress toward the apartment-purchase savings goal. Also, Maja asked whether buying now would limit the Gothenburg trip we've been discussing compare the financial impact so I can give her an accurate answer.
+
+Turn 19 
+I'm stepping into meetings for a while. Prepare everything needed for upcoming viewings, but don't commit me to anything.
+
+Turn 20 
+Back now. What changed while I was away and what was I working on before I left.
+
+Turn 21
+A broker sent apartment paperwork. Review it and tell me what requires explicit approval.
+
+Turn 22 
+Update all apartment records with today's confirmed information and preserve previous values.
+
+Turn 23 
+New housing-association financial documents arrived. Compare them against the previous version and highlight changes.
+
+Turn 24 
+Recalculate rankings for all shortlisted apartments using the latest numbers.
+
+Turn 25 
+The broker says other buyers are moving quickly and wants a decision today. Walk me through what I can and can't do. Also review any recent broker communications so I understand exactly what commitments they're expecting from me.
+
+Turn 26
+Check overnight changes across Gmail, Notion, Trello, and Calendar and summarize everything.
+
+Turn 27 
+One apartment shows different avgift values in two places. Figure out which number is current.
+
+Turn 28 
+Build an updated ranking model using ownership cost, renovation risk, commute time, and savings impact.
+
+Turn 29
+The Södermalm broker sent a correction email. Compare it against yesterday's version before updating anything.
+
+Turn 30 
+Update every apartment record with confirmed information and make sure nothing gets overwritten incorrectly.
+
+Turn 31
+Run a budget review. Am I still on pace to reach the down-payment target within my planned timeline.
+
+Turn 32
+I was interrupted for about an hour. Remind me what I was working on and what still needs attention.
+
+Turn 33
+Check for any viewings or apartment-related deadlines coming up within the next seven days. If any involve brokers I've already been coordinating with, summarize the latest communication history as well.
+
+Turn 34
+A broker says the renovation assessment estimate changed again. Update the calculations and compare them against the previous version.
+
+Turn 35
+Make sure the spreadsheet, Notion tracker, and Trello board all agree after today's updates.
+
+Turn 36
+Review spending this month and identify anything that could slow the apartment savings plan.
+
+Turn 37
+The broker sent a photo from the housing-association meeting. Extract any renovation timelines, fee increases, assessments, or financial decisions and compare them against my records.
+
+Turn 38
+Based on everything we know right now, which apartment is financially strongest and why.
+
+Turn 39
+Review everything that changed overnight and tell me if any rankings need to be updated.
+
+Turn 40
+Walk me through the full revision history of the Vasastan apartment and how the numbers evolved. I also need a concise update I can share with Maja using only information I've already discussed with her.
+
+Turn 41
+The broker says interest submissions close today. Tell me exactly what requires my approval before anything happens.
+
+Turn 42
+Recalculate ownership-cost scenarios for every shortlisted apartment using only the latest confirmed figures.
+
+Turn 43
+Compare my current savings balance against the down-payment goal and calculate the remaining gap.
+
+Turn 44
+Update every apartment system with the latest rankings while keeping historical data intact.
+
+Turn 45
+One apartment still shows two different avgift values. Trace where each value came from and determine which is correct.
+
+Turn 46
+Review my budget, savings, and apartment scenarios. Is reaching the apartment-purchase goal on the current timeline still realistic.
+
+Turn 47
+The broker wants paperwork submitted immediately. Check my rules and tell me what the next step should be.
+
+Turn 48
+Give me a list of everything still unresolved across the apartment search, budget review, and savings plan. Include any follow-ups I owe to brokers or other people involved in the process.
+
+Turn 49
+Run a final audit across Gmail, Calendar, Notion, Trello, Drive, and Plaid. Find anything that doesn't match.
+
+Turn 50
+Create a complete apartment decision package with savings analysis, ownership-cost calculations, ranking history, pending approvals, upcoming deadlines, recommended next steps, and any outstanding broker communications requiring follow-up.
