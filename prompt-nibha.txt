@@ -1,11 +1,11 @@
 Turn 1
-Pull up my apartment savings tracker, Plaid budget summary and any broker emails that came in overnight. I want to see where I stand before work.
+Pull up my apartment savings tracker, Plaid budget summary and any broker mails that came in overnight. I want to see where I stand before work.
 
 Turn 2 
 Show me every apartment currently in the Notion tracker. Include asking price, avgift, estimated monthly ownership cost and current Trello status.
 
 Turn 3 
-A broker emailed revised numbers for the Vasastan apartment. Compare them against what's currently stored and tell me exactly what changed.
+A broker mailed revised numbers for the Vasastan apartment. Compare them against what's currently stored and tell me exactly what changed.
 
 Turn 4 
 Update the apartment analysis document with any confirmed changes from this morning and make sure the tracker stays consistent.
@@ -26,7 +26,7 @@ Turn 9
 Compare my actual spending from Plaid against the monthly budget categories. Flag any category that's drifting off target.
 
  Turn 10
-A new apartment alert arrived by email. Compare it against my top candidates and tell me if it deserves a viewing.
+A new apartment alert arrived by mail. Compare it against my top candidates and tell me if it deserves a viewing.
 
 Turn 11 
 Schedule any promising viewings on my calendar, but don't confirm attendance without checking my existing commitments.
